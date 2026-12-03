@@ -135,6 +135,12 @@ El `if` es la clave: el token **solo avisa cuando la página se carga desde un d
 
 **Clave:** lo difícil no es crear las trampas, sino colocarlas donde un intruso las buscaría de verdad.
 
+## Idea propia: tarjeta de crédito trampa
+
+Un canarytoken de tarjeta de crédito es una tarjeta falsa que avisa cuando alguien intenta cobrarla o usarla. En canarytokens.org no estaba disponible para generarlo, pero me parece una idea muy potente para detectar robos de datos, así que la dejo apuntada como escenario de uso.
+
+**Escenario que he pensado:** colocar una tarjeta falsa dentro de una base de datos, junto a tarjetas reales. Funcionaría como última línea de defensa: si un atacante se salta todas las barreras de seguridad y consigue volcar la base de datos de tarjetas, en cuanto intente usar la tarjeta trampa saltaría la alarma. Así me enteraría del robo de tarjetas aunque todo lo demás hubiera fallado.
+
 ## Limitaciones
 
 - Dependen de que el intruso las toque: no sustituyen a otras defensas.
