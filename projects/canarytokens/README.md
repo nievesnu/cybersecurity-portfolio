@@ -39,11 +39,11 @@ Me llega una alerta por email con la nota que identifica la trampa
 
 **Cómo funciona:** el .docx lleva incrustado un recurso remoto. Al abrirlo, Word intenta cargarlo y eso dispara la alerta.
 
-![Explicación del token de documento Word](img/1796298852584_image.png)
+<img src="img/1796298852584_image.png" width="400" alt="Explicación del token de documento Word">
 
 **Ajustes al crearlo:**
 
-![Ajustes del token de documento Word](img/1796298916510_image.png)
+<img src="img/1796298916510_image.png" width="400" alt="Ajustes del token de documento Word">
 
 > **Nota — AI/Agent Guardrail:** Canarytokens incluye una opción para incrustar en el documento un texto (normalmente en Base64) pensado para **confundir a agentes de IA** que procesen el archivo. El propio panel avisa de que probarlo con tu propia cuenta de IA puede disparar sus salvaguardas y acabar con la cuenta suspendida, así que **no conviene probarlo contra tu propio asistente**. Es una defensa pensada para la época de los agentes automáticos.
 
@@ -51,7 +51,7 @@ Me llega una alerta por email con la nota que identifica la trampa
 
 **Punto a comprobar:** Word abre los archivos descargados en **Vista protegida**, que bloquea el contenido remoto. La alerta solo salta al pulsar "Habilitar edición". Tampoco salta si se abre en Google Drive, en un visor del móvil o convertido a PDF.
 
-**Resultado:** _pendiente_
+**Resultado:** verificado. La alerta salta al abrir el documento (probado con una prueba propia, reminder *Test*).
 
 ## Trampa 2: URL (Web bug)
 
@@ -59,7 +59,7 @@ Me llega una alerta por email con la nota que identifica la trampa
 
 **Cómo funciona:** es una URL única. Cualquier visita genera una alerta.
 
-![Web bug creado y activo](img/1796298450527_image.png)
+<img src="img/1796298450527_image.png" width="400" alt="Web bug creado y activo">
 
 ### Cómo disfrazar el enlace
 
@@ -72,7 +72,7 @@ La URL del token no se puede cambiar, pero sí disfrazar para que no cante:
 
 > El desajuste entre el texto que se ve y el destino real del enlace es, precisamente, la técnica del phishing. Por eso este ejercicio también enseña a desconfiar de los enlaces y comprobar su destino antes de pulsar.
 
-**Resultado:** _pendiente_
+**Resultado:** verificado. Recibí varios accesos; ver la tabla de resultados.
 
 ## Trampa 3: web clonada (Cloned Website)
 
@@ -82,9 +82,23 @@ La URL del token no se puede cambiar, pero sí disfrazar para que no cante:
 
 **Despliegue:** JavaScript insertado en hifa.es (web propia). _Pendiente: simular el clonado en otro dominio de prueba para verificar la alerta._
 
-> 📸 Captura: creación del token y snippet de JavaScript
+**Snippet insertado en hifa.es:**
 
-> 📸 Captura: alerta al cargar la web desde otro dominio
+```javascript
+if (window.location.hostname != "hifa.es"
+    && !window.location.hostname.endsWith(".hifa.es")) {
+  var p = !document.location.protocol.startsWith("http") ? "http:" : document.location.protocol;
+  var l = location.href;
+  var r = document.referrer;
+  var m = new Image();
+  m.src = p + "//canarytokens.com/tags/qvb824mbw96dyqye73cwqh30h/post.jsp?l="
+          + encodeURI(l) + "&r=" + encodeURI(r);
+}
+```
+
+El `if` es la clave: el token **solo avisa cuando la página se carga desde un dominio distinto de hifa.es**, es decir, cuando alguien ha clonado la web y la aloja en otro sitio. Los visitantes normales de hifa.es no disparan nada.
+
+> 📸 Captura: alerta al cargar la web clonada desde otro dominio (pendiente)
 
 **Resultado:** _pendiente_
 
@@ -92,11 +106,15 @@ La URL del token no se puede cambiar, pero sí disfrazar para que no cante:
 
 ## Resultados
 
-| Trampa | ¿Saltó? | Tiempo hasta la alerta | Datos recibidos |
-|---|---|---|---|
-| Documento Word | _pendiente_ | _pendiente_ | _pendiente_ |
-| URL (Web bug) | _pendiente_ | _pendiente_ | _pendiente_ |
-| Web clonada (hifa.es) | _pendiente_ | _pendiente_ | _pendiente_ |
+| Trampa | ¿Saltó? | Qué lo disparó |
+|---|---|---|
+| Documento Word | Sí | Mi propia prueba (reminder *Test*), desde una IP residencial en España |
+| URL (Web bug) | Sí, varias veces | Varias IPs residenciales en España (personas) y una IP de Google Cloud (acceso automático, no una persona) |
+| Web clonada (hifa.es) | Pendiente | Solo salta si la web se carga desde un dominio distinto de hifa.es |
+
+> **Hallazgo interesante:** el Web bug no solo registró clics de personas (IPs residenciales españolas), sino también un acceso desde una IP de Google Cloud. No era nadie mirando: es una vista previa o un escáner automático (la mensajería y el correo suelen abrir el enlace para comprobarlo antes de mostrarlo). Enseña a no confundir un acceso automático con una persona real.
+
+> **Sobre las IPs:** cada alerta incluye la IP de origen, que es un dato personal. Describo el tipo de IP (residencial / nube) pero no publico las direcciones completas.
 
 ### Cómo leer una alerta
 
