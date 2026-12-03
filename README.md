@@ -18,7 +18,7 @@ Portfolio de ciberseguridad de **Nieves Núñez**, graduada en Ingeniería Infor
 
 Proyectos prácticos en curso (diciembre 2026). Cada uno tendrá su write-up con capturas cuando esté terminado.
 
-- [ ] **Trampas digitales con Canarytokens:** detectar intrusos con documentos, URLs y credenciales trampa
+- [ ] **[Trampas digitales con Canarytokens](projects/canarytokens/README.md):** detectar intrusos con documentos, URLs y credenciales trampa
 - [ ] **Informe de auditoría web modelo:** auditoría de OWASP Juice Shop con resumen ejecutivo, hallazgos, riesgo y solución
 - [ ] **SOC en casa con Wazuh:** servidor y agente en máquinas virtuales, alertas y ataques simulados contra mi propio laboratorio
 - [ ] **Write-ups de Hack The Box:** máquinas Medium retiradas
@@ -28,6 +28,8 @@ Proyectos prácticos en curso (diciembre 2026). Cada uno tendrá su write-up con
 ```
 cybersecurity-portfolio/
 ├── README.md
+├── projects/
+│   └── canarytokens/     # Proyecto 1: trampas digitales
 ├── roadmap/
 │   └── README.md        # Plan de aprendizaje (diciembre 2026 → enero 2027)
 └── tools/
@@ -35,6 +37,7 @@ cybersecurity-portfolio/
     └── tools.md          # Herramientas por categoría
 ```
 
+- [**projects/**](projects/): proyectos prácticos con su write-up.
 - [**roadmap/**](roadmap/README.md): hoja de ruta orientativa con objetivos, proyectos, certificaciones y recursos.
 - [**tools/**](tools/): script para instalar mi entorno de herramientas de ciberseguridad y su documentación.
 
