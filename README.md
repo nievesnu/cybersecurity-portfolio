@@ -1,77 +1,48 @@
-# Cybersecurity-portfolio
-Repositorio para documentar aprendizaje práctico en ciberseguridad, cursos, herramientas y análisis de laboratorio
+# Cybersecurity Portfolio
 
-## Repository Structure
+Portfolio de ciberseguridad de **Nieves Núñez**, estudiante de Ingeniería Informática (UCM). Aquí reúno mis proyectos prácticos, write-ups y apuntes, y enlazo los repositorios donde está cada parte.
+
+**Enfoque actual:** pentesting en máquinas reales (Hack The Box, PortSwigger) y blue team (SOC con Wazuh). Próximo objetivo: certificación **eJPT**.
+
+## Repositorios
+
+| Repositorio | Contenido |
+|---|---|
+| [tryhackme-writeups](https://github.com/nievesnu/tryhackme-writeups) | Write-ups de TryHackMe: Pre Security, Cyber Security 101 y retos OSINT/CTF (flags ocultas) |
+| [overthewire-bandit](https://github.com/nievesnu/overthewire-bandit) | Write-ups de OverTheWire Bandit: línea de comandos de Linux, SSH y manejo de ficheros |
+| [a-dark-room-security-analysis](https://github.com/nievesnu/a-dark-room-security-analysis) | Análisis de seguridad client-side del juego web *A Dark Room*: ingeniería inversa, manipulación del estado y abuso de lógica |
+| [cisco-netacad-cybersecurity](https://github.com/nievesnu/cisco-netacad-cybersecurity) | Cisco NetAcad: Introduction to Cybersecurity (certificado) y Endpoint Security |
+| [microsoft-sc900-notes](https://github.com/nievesnu/microsoft-sc900-notes) | Apuntes de Microsoft SC-900: seguridad, cumplimiento e identidad, Zero Trust y GRC |
+
+## Proyectos
+
+Proyectos prácticos en curso (diciembre 2026). Cada uno tendrá su write-up con capturas cuando esté terminado.
+
+- [ ] **Trampas digitales con Canarytokens:** detectar intrusos con documentos, URLs y credenciales trampa
+- [ ] **Informe de auditoría web modelo:** auditoría de OWASP Juice Shop con resumen ejecutivo, hallazgos, riesgo y solución
+- [ ] **SOC en casa con Wazuh:** servidor y agente en máquinas virtuales, alertas y ataques simulados contra mi propio laboratorio
+- [ ] **Write-ups de Hack The Box:** máquinas Medium retiradas
+
+## En este repositorio
 
 ```
-📂 cybersecurity-portfolio/
+cybersecurity-portfolio/
 ├── README.md
-├── courses/
-│   └── Introduction to Cybersecurity
-│   │   └── cisco.md
-│   └── Microsoft Learn SC-900
-│   │   └── introduction&evaluation.md
-│   └── TryHackMe/
-│       ├── Pre-Security/
-│       ├── Cyber Security 101/
-│       ├── Jr Penetration Tester/
-│       ├── SOC Level 1/
-│       └── ...
-├── logs-analysis/
-│   └── análisis_apache.md
-├── powershell-tools/
-│   └── listar_procesos.ps1
-│
-├── labs/
-│   ├── machines/
-│   └── challenges/
-│
-├── notes/
-│   ├── networking/
-│   ├── linux/
-│   ├── windows/
-│   ├── web/
-│   ├── cryptography/
-│   └── blue-team/
-│
-└── roadmap/
-    └── README.md
+├── roadmap/
+│   └── README.md        # Plan de aprendizaje (diciembre 2026 → enero 2027)
+└── tools/
+    ├── ciberseguridad.sh # Script de instalación de herramientas
+    └── tools.md          # Herramientas por categoría
 ```
 
- ### `courses/`
+- [**roadmap/**](roadmap/README.md): hoja de ruta orientativa con objetivos, proyectos, certificaciones y recursos.
+- [**tools/**](tools/): script para instalar mi entorno de herramientas de ciberseguridad y su documentación.
 
- Documentación de los cursos y rooms realizados.
+## Ética
 
- ### `labs/`
+- Solo publico write-ups de máquinas y retos **retirados** o cuyas normas permiten publicarlos, sin flags.
+- Solo ataco **mis propias máquinas o laboratorios autorizados**.
 
- Prácticas independientes, máquinas, challenges y otros ejercicios.
+## Contacto
 
- ### `notes/`
-
- Apuntes generales que no pertenecen exclusivamente a una room.
-
- ### `roadmap/`
-
- Planificación personal de aprendizaje y posibles especializaciones.
-
----
-
- # Documentation Style
-
- Cada room documentada contiene principalmente:
-
- - Conceptos aprendidos.
-- Herramientas utilizadas.
-- Procedimientos importantes.
-- Comandos relevantes.
-- Respuestas de las preguntas.
-- Flags obtenidas cuando corresponda.
-- Conclusiones y conocimientos adquiridos.
-
- La documentación está orientada a registrar **lo que he aprendido y realizado**, no simplemente a almacenar respuestas.
-
----
-
- # Goal
-
- El objetivo a largo plazo es construir una base sólida de conocimientos y experiencia práctica para poder especializarme progresivamente.
+- GitHub: [@nievesnu](https://github.com/nievesnu)
