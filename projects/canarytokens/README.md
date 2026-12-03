@@ -1,25 +1,25 @@
 # Trampas digitales con Canarytokens
 
-Detectar a un intruso con archivos, enlaces y credenciales trampa que avisan en cuanto alguien los toca.
+Detectar a un intruso con archivos, enlaces y webs trampa que avisan en cuanto alguien los toca.
 
-> **Estado:** en curso. Los resultados y capturas marcados como _pendiente_ se completan tras las pruebas.
+> **Estado:** en curso. Las 3 trampas están creadas. Pendiente de completar resultados y algunas capturas.
 
 ## Qué es un canarytoken
 
-Un canarytoken (o *honeytoken*) es un recurso falso que no tiene ningún uso legítimo: un documento, una URL o unas credenciales. Como nadie debería tocarlo, **cualquier acceso es sospechoso por definición**. Cuando alguien lo abre o lo usa, el token "llama a casa" y recibo una alerta con datos del acceso.
+Un canarytoken (o *honeytoken*) es un recurso falso que no tiene ningún uso legítimo: un documento, una URL o una web. Como nadie debería tocarlo, **cualquier acceso es sospechoso por definición**. Cuando alguien lo abre o lo usa, el token "llama a casa" y recibo una alerta con datos del acceso.
 
 Uso [canarytokens.org](https://canarytokens.org/generate), el servicio gratuito de Thinkst: no requiere cuenta ni instalar nada. También se puede autoalojar ([repositorio](https://github.com/thinkst/canarytokens)).
 
 ### Por qué es útil
 
-- **Casi sin falsos positivos:** a diferencia de un antivirus o un IDS, no hay que interpretar comportamientos. Si salta, alguien ha tocado algo que no debía.
+- **Casi sin falsos positivos:** si salta, alguien ha tocado algo que no debía.
 - **Detecta lo que otras defensas no ven:** un intruso que ya ha entrado con credenciales válidas, o un empleado curioseando donde no debe.
 - **Coste cero** y minutos de configuración.
 
 ## Cómo funciona
 
 ```
-Intruso abre el documento / visita la URL / usa la clave
+Intruso abre el documento / visita la URL / clona la web
         ↓
 El token hace una petición (HTTP o DNS) a canarytokens.org
         ↓
@@ -30,9 +30,8 @@ Me llega una alerta por email con la nota que identifica la trampa
 
 ## Laboratorio
 
-- **Entorno:** _pendiente_ (p. ej. VM Windows 10 en VirtualBox y mi equipo personal)
 - **Alertas:** email
-- Todas las trampas están en **equipos propios**.
+- Todas las trampas están en **equipos o dominios propios**.
 
 ## Trampa 1: documento Word
 
@@ -40,17 +39,19 @@ Me llega una alerta por email con la nota que identifica la trampa
 
 **Cómo funciona:** el .docx lleva incrustado un recurso remoto. Al abrirlo, Word intenta cargarlo y eso dispara la alerta.
 
-**Despliegue:** _pendiente_ (nombre del archivo y ubicación, p. ej. `Nominas_2026.docx` en una carpeta "RRHH")
+![Explicación del token de documento Word](img/1796298852584_image.png)
 
-> 📸 Captura: creación del token
+**Ajustes al crearlo:**
 
-> 📸 Captura: documento colocado en la carpeta
+![Ajustes del token de documento Word](img/1796298916510_image.png)
 
-> 📸 Captura: alerta recibida
+> **Nota — AI/Agent Guardrail:** Canarytokens incluye una opción para incrustar en el documento un texto (normalmente en Base64) pensado para **confundir a agentes de IA** que procesen el archivo. El propio panel avisa de que probarlo con tu propia cuenta de IA puede disparar sus salvaguardas y acabar con la cuenta suspendida, así que **no conviene probarlo contra tu propio asistente**. Es una defensa pensada para la época de los agentes automáticos.
+
+> ⚠️ **Aviso:** el documento de ejemplo ([`files/prueba_nivel.docx`](files/prueba_nivel.docx)) es un **canarytoken activo**: si se abre, dispara una alerta. Se publica solo a nivel informativo. Ver el [aviso completo](files/README.md).
+
+**Punto a comprobar:** Word abre los archivos descargados en **Vista protegida**, que bloquea el contenido remoto. La alerta solo salta al pulsar "Habilitar edición". Tampoco salta si se abre en Google Drive, en un visor del móvil o convertido a PDF.
 
 **Resultado:** _pendiente_
-
-**Lo que aprendí:** _pendiente_. Punto a comprobar: Word abre los archivos descargados en **Vista protegida**, que bloquea el contenido remoto. La alerta solo salta al pulsar "Habilitar edición". Tampoco salta si se abre en Google Drive, en un visor del móvil o convertido a PDF.
 
 ## Trampa 2: URL (Web bug)
 
@@ -58,63 +59,61 @@ Me llega una alerta por email con la nota que identifica la trampa
 
 **Cómo funciona:** es una URL única. Cualquier visita genera una alerta.
 
-**Despliegue:** _pendiente_ (p. ej. en `acceso_panel_admin.txt` o como marcador del navegador)
+![Web bug creado y activo](img/1796298450527_image.png)
 
-> 📸 Captura: creación del token
+### Cómo disfrazar el enlace
 
-> 📸 Captura: archivo con la URL
+La URL del token no se puede cambiar, pero sí disfrazar para que no cante:
 
-> 📸 Captura: alerta recibida
+- **Token "Fast Redirect"** en vez de Web bug: registra el acceso y además redirige a una web real que tú elijas, así quien hace clic no se encuentra una página en blanco y parece un enlace normal.
+- **Un acortador** (bit.ly, etc.): oculta la URL del canary de forma natural.
+- **Tu propia etiqueta** como texto del enlace ("Documento compartido", "Mira esto") en lugar del nombre de otra empresa.
+- **Un QR** que apunte al canary, para la versión "móvil".
+
+> El desajuste entre el texto que se ve y el destino real del enlace es, precisamente, la técnica del phishing. Por eso este ejercicio también enseña a desconfiar de los enlaces y comprobar su destino antes de pulsar.
 
 **Resultado:** _pendiente_
 
-## Trampa 3: credenciales falsas (AWS API keys)
+## Trampa 3: web clonada (Cloned Website)
 
-**Tipo:** AWS API keys
+**Tipo:** Cloned Website (JavaScript) · dominio propio: **hifa.es**
 
-**Cómo funciona:** genera un par de claves de AWS únicas y sin permisos. Si alguien las usa contra la API de AWS, salta la alerta. Es la trampa que más se parece a lo que buscan los atacantes y las herramientas automáticas que rastrean credenciales filtradas.
+**Cómo funciona:** se añade un pequeño fragmento de JavaScript a las páginas de mi web. Si alguien copia la web y la aloja en otro dominio (lo típico en el phishing, para imitar una web real), el JavaScript detecta que el dominio no es el original y dispara la alerta. Sirve para **detectar clones de tu propia web**.
 
-**Despliegue:** _pendiente_ (p. ej. en `~/.aws/credentials` o un `config.bak`)
+**Despliegue:** JavaScript insertado en hifa.es (web propia). _Pendiente: simular el clonado en otro dominio de prueba para verificar la alerta._
 
-**Prueba:**
+> 📸 Captura: creación del token y snippet de JavaScript
 
-```bash
-aws configure            # introducir las claves falsas
-aws sts get-caller-identity
-```
+> 📸 Captura: alerta al cargar la web desde otro dominio
 
-El comando falla (las claves no tienen permisos), pero el intento queda registrado.
+**Resultado:** _pendiente_
 
-> 📸 Captura: claves colocadas
-
-> 📸 Captura: alerta recibida
-
-**Resultado:** _pendiente_ (esta alerta suele tardar unos minutos más que las demás)
+**Ética:** solo se prueba sobre mi propia web.
 
 ## Resultados
 
 | Trampa | ¿Saltó? | Tiempo hasta la alerta | Datos recibidos |
 |---|---|---|---|
 | Documento Word | _pendiente_ | _pendiente_ | _pendiente_ |
-| URL | _pendiente_ | _pendiente_ | _pendiente_ |
-| Credenciales AWS | _pendiente_ | _pendiente_ | _pendiente_ |
+| URL (Web bug) | _pendiente_ | _pendiente_ | _pendiente_ |
+| Web clonada (hifa.es) | _pendiente_ | _pendiente_ | _pendiente_ |
 
 ### Cómo leer una alerta
 
 - **Token / memo:** identifica qué trampa ha saltado. Por eso cada trampa lleva una nota que dice dónde está.
-- **IP de origen:** desde dónde se accedió. Consultando a quién pertenece (por ejemplo con `whois` o ipinfo.io) se distingue una persona (IP de un operador doméstico o móvil) de un bot o un servicio en la nube.
-- **User-agent:** qué programa hizo la petición (navegador, Word, la CLI de AWS, un bot…).
+- **IP de origen:** desde dónde se accedió. Consultándola (por ejemplo con `whois` o ipinfo.io) se distingue una persona (IP de un operador doméstico o móvil) de un bot o un servicio en la nube.
+- **User-agent:** qué programa hizo la petición (navegador, Word, un bot…).
+
+> Ojo: las IPs y datos de las alertas son datos personales. No se publican, y en las capturas aparecen tapados.
 
 ## Uso en una pyme
 
-Ideas de despliegue realista, sin coste y sin mantenimiento:
-
-- **Documento trampa** con nombre atractivo (`Nominas`, `Contraseñas`, `Datos bancarios`) en la carpeta compartida o el NAS: detecta a quien husmea en archivos que no le corresponden o a un atacante que ya está dentro.
-- **Credenciales falsas** en el equipo del administrador o en un repositorio de código: detectan robo de credenciales.
+- **Documento trampa** con nombre atractivo (`Nominas`, `Contraseñas`) en la carpeta compartida o el NAS: detecta a quien husmea donde no le corresponde.
+- **Web clonada:** detecta cuando alguien copia la web de la empresa para montar una campaña de phishing contra sus clientes.
 - **URL trampa** en un archivo de notas o en la wiki interna como "panel de administración".
-- **Alertas** a un email o canal que alguien revise de verdad.
+- **Credenciales falsas** (token de AWS API keys) en el equipo del administrador o en un repositorio: detectan robo de credenciales. *Idea para una cuarta trampa más adelante.*
 
-**Qué hacer cuando salta:** identificar la trampa por la nota, comprobar si fue un acceso legítimo (alguien de la empresa), y si no lo fue, tratarlo como incidente: revisar ese equipo, cambiar contraseñas y bloquear la IP si es externa.
+**Qué hacer cuando salta:** identificar la trampa por la nota, comprobar si el acceso fue legítimo y, si no, tratarlo como incidente: revisar el equipo, cambiar contraseñas y bloquear la IP si es externa.
 
 **Clave:** lo difícil no es crear las trampas, sino colocarlas donde un intruso las buscaría de verdad.
 
@@ -122,12 +121,12 @@ Ideas de despliegue realista, sin coste y sin mantenimiento:
 
 - Dependen de que el intruso las toque: no sustituyen a otras defensas.
 - Algunas se pueden evitar (Vista protegida en Word, abrir documentos sin conexión).
-- Las vistas previas automáticas de apps de mensajería y los escáneres de correo pueden dispararlas sin que haya una persona detrás.
+- Las vistas previas de apps de mensajería y los escáneres de correo pueden dispararlas sin que haya una persona detrás.
 - La IP registrada puede ser de una VPN, Tor o un proxy.
 
 ## Ética
 
-Las trampas solo se despliegan en equipos propios o con permiso explícito. Las IPs y datos de las alertas son datos personales: no se publican, y en las capturas aparecen tapados.
+Las trampas solo se despliegan en equipos o dominios propios, o con permiso explícito. Las IPs y datos de las alertas son datos personales: no se publican, y en las capturas aparecen tapados.
 
 ## Recursos
 
