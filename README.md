@@ -1,6 +1,6 @@
 # Cybersecurity Portfolio
 
-Portfolio de ciberseguridad de **Nieves Núñez**, estudiante de Ingeniería Informática (UCM). Aquí reúno mis proyectos prácticos, write-ups y apuntes, y enlazo los repositorios donde está cada parte.
+Portfolio de ciberseguridad de **Nieves Núñez**, graduada en Ingeniería Informática (UCM). Aquí reúno mis proyectos prácticos, write-ups y apuntes, y enlazo los repositorios donde está cada parte.
 
 **Enfoque actual:** pentesting en máquinas reales (Hack The Box, PortSwigger) y blue team (SOC con Wazuh). Próximo objetivo: certificación **eJPT**.
 
