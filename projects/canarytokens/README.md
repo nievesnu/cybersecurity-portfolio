@@ -51,7 +51,7 @@ Me llega una alerta por email con la nota que identifica la trampa
 
 **Punto a comprobar:** Word abre los archivos descargados en **Vista protegida**, que bloquea el contenido remoto. La alerta solo salta al pulsar "Habilitar edición". Tampoco salta si se abre en Google Drive, en un visor del móvil o convertido a PDF.
 
-**Resultado:** verificado. La alerta salta al abrir el documento (probado con una prueba propia, reminder *Test*).
+**Resultado:** verificado. La alerta salta al abrir el documento (probado con una prueba propia).
 
 ## Trampa 2: URL (Web bug)
 
@@ -80,7 +80,7 @@ La URL del token no se puede cambiar, pero sí disfrazar para que no cante:
 
 **Cómo funciona:** se añade un pequeño fragmento de JavaScript a las páginas de mi web. Si alguien copia la web y la aloja en otro dominio (lo típico en el phishing, para imitar una web real), el JavaScript detecta que el dominio no es el original y dispara la alerta. Sirve para **detectar clones de tu propia web**.
 
-**Despliegue:** JavaScript insertado en hifa.es (web propia). _Pendiente: simular el clonado en otro dominio de prueba para verificar la alerta._
+**Despliegue:** JavaScript insertado en hifa.es (web propia).
 
 **Snippet insertado en hifa.es:**
 
@@ -98,9 +98,9 @@ if (window.location.hostname != "hifa.es"
 
 El `if` es la clave: el token **solo avisa cuando la página se carga desde un dominio distinto de hifa.es**, es decir, cuando alguien ha clonado la web y la aloja en otro sitio. Los visitantes normales de hifa.es no disparan nada.
 
-> 📸 Captura: alerta al cargar la web clonada desde otro dominio (pendiente)
+> 📸 Captura: alerta al cargar la web clonada desde otro dominio (pendiente, estoy esperando a que alguien la haga saltar)
 
-**Resultado:** _pendiente_
+**Resultado:** _se espera un correo electronico con la ip desde donde se ha lanzado la web clonada_
 
 **Ética:** solo se prueba sobre mi propia web.
 
@@ -108,7 +108,7 @@ El `if` es la clave: el token **solo avisa cuando la página se carga desde un d
 
 | Trampa | ¿Saltó? | Qué lo disparó |
 |---|---|---|
-| Documento Word | Sí | Mi propia prueba (reminder *Test*), desde una IP residencial en España |
+| Documento Word | Sí | Mi propia prueba, desde una IP residencial en España |
 | URL (Web bug) | Sí, varias veces | Varias IPs residenciales en España (personas) y una IP de Google Cloud (acceso automático, no una persona) |
 | Web clonada (hifa.es) | Pendiente | Solo salta si la web se carga desde un dominio distinto de hifa.es |
 
