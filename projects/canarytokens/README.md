@@ -2,7 +2,7 @@
 
 Detectar a un intruso con archivos, enlaces y webs trampa que avisan en cuanto alguien los toca.
 
-> **Estado:** en curso. Las 3 trampas están creadas. Pendiente de completar resultados y algunas capturas.
+> **Estado:** completado. Las 3 trampas están creadas y documentadas. Pendiente de hacer saltar la clonación de web de forma orgánica.
 
 ## Qué es un canarytoken
 
