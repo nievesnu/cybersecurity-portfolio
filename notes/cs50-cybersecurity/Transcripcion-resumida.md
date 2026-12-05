@@ -22,7 +22,7 @@
   - Un PIN de 4 dígitos tiene 10.000 combinaciones y se rompe en milisegundos.
   - Con 4 letras (mayúsculas y minúsculas) son unos 7 millones, unos segundos.
   - Con 4 caracteres de 94 posibles son unos 78 millones. Aquí se ríe de cómo lo muestran las películas de Hollywood.
-  - Con 8 caracteres son unos 6.000 billones (6 cuatrillones en inglés). Conclusión: lo que importa es la longitud.
+  - Con 8 caracteres son unos 6.000 billones (6 quadrillion en inglés, porque un cuatrillón en español es una cifra mucho mayor). Conclusión: lo que importa es la longitud.
 - **21:00** Preguntas del público: biometría, y por qué hay sistemas que siguen usando PIN de 4 dígitos (por usabilidad).
 - **24:00–36:00** Recomendaciones del **NIST**, el organismo de estándares de EE. UU.:
   - Mínimo 8 caracteres, y los sitios deberían aceptar hasta 64 (mejor una frase larga que algo raro y corto).
