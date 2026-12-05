@@ -103,12 +103,6 @@
 - **objdump / readelf (via binutils)** — [https://www.gnu.org/software/binutils/](https://www.gnu.org/software/binutils/)  
   Análisis de binarios.
 
----
-
-Aquí lo tienes, Nieves — **tu texto en formato Markdown**, limpio y listo para tu portfolio o tu documentación técnica.
-
----
-
 # Script de instalación de herramientas de ciberseguridad
 
 Aquí está el script donde instalar todas las herramientas:
