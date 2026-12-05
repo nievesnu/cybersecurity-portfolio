@@ -1,7 +1,7 @@
 # CS50 Cybersecurity (Harvard)
 
-- **Transcripción Vídeo:** [Transcripcion-resumida.md](notes/cs50-cybersecurity/Transcripcion-resumida.md).
-- **Hallazgos y Reflexión:** [Hallazgos.md](notes/cs50-cybersecurity/Hallazgos.md)
+- **Transcripción Vídeo:** [Transcripcion-resumida.md](Transcripcion-resumida.md).
+- **Hallazgos y Reflexión:** [Hallazgos.md](Hallazgos.md)
 - **Profesor:** David Malan (Harvard)
 - **Duración:** 7 h 44 min, en 5 bloques
 
