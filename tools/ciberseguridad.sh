@@ -1,27 +1,25 @@
 #!/bin/bash
+# Instala mi entorno de herramientas de ciberseguridad.
+# Pensado para distribuciones basadas en Debian con apt (Kali, Debian, Ubuntu).
+# Solo se listan herramientas: apt instala por su cuenta las librerías que necesitan.
+# Uso: chmod +x ciberseguridad.sh && ./ciberseguridad.sh
 
-sudo apt update && sudo apt install -y \
-dirb \
-john \
-john-data \
-gpg \
-gpg-agent \
-gpgv \
-gpgsm \
-dirmngr \
-libgcrypt20 \
-libgnutls30t64 \
-libfido2-1 \
-libargon2-1 \
-libcrypt1 \
-libcryptsetup12 \
-libimage-exiftool-perl \
-imagemagick \
-graphicsmagick \
-bind9-host \
-bind9-dnsutils \
-iputils-ping \
-iproute2 \
-apparmor \
-bubblewrap \
-file
+set -euo pipefail
+
+sudo apt update
+sudo apt install -y \
+  dirb \
+  john \
+  gnupg \
+  gpgsm \
+  libimage-exiftool-perl \
+  imagemagick \
+  graphicsmagick \
+  bind9-host \
+  bind9-dnsutils \
+  iputils-ping \
+  iproute2 \
+  apparmor \
+  bubblewrap \
+  file \
+  binutils
