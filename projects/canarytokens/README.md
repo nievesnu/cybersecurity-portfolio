@@ -39,11 +39,11 @@ Me llega una alerta por email con la nota que identifica la trampa
 
 **Cómo funciona:** el .docx lleva incrustado un recurso remoto. Al abrirlo, Word intenta cargarlo y eso dispara la alerta.
 
-<img src="img/1796298852584_image.png" width="400" alt="Explicación del token de documento Word">
+<img src="img/word-token-explicacion.png" width="400" alt="Explicación del token de documento Word">
 
 **Ajustes al crearlo:**
 
-<img src="img/1796298916510_image.png" width="400" alt="Ajustes del token de documento Word">
+<img src="img/word-token-ajustes.png" width="400" alt="Ajustes del token de documento Word">
 
 > **Nota — AI/Agent Guardrail:** Canarytokens incluye una opción para incrustar en el documento un texto (normalmente en Base64) pensado para **confundir a agentes de IA** que procesen el archivo. El propio panel avisa de que probarlo con tu propia cuenta de IA puede disparar sus salvaguardas y acabar con la cuenta suspendida, así que **no conviene probarlo contra tu propio asistente**. Es una defensa pensada para la época de los agentes automáticos.
 
@@ -59,7 +59,7 @@ Me llega una alerta por email con la nota que identifica la trampa
 
 **Cómo funciona:** es una URL única. Cualquier visita genera una alerta.
 
-<img src="img/1796298450527_image.png" width="400" alt="Web bug creado y activo">
+<img src="img/web-bug-activo.png" width="400" alt="Web bug creado y activo">
 
 ### Cómo disfrazar el enlace
 
