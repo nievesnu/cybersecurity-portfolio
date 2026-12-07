@@ -1,5 +1,7 @@
 # Cybersecurity Portfolio
 
+> **English summary:** Cybersecurity portfolio of Nieves Núñez, Computer Engineering graduate (UCM). It collects hands-on projects, write-ups and study notes, currently focused on pentesting (Hack The Box, PortSwigger) and blue team work (a home SOC with Wazuh), with the eJPT certification as the next goal. Content is written in Spanish.
+
 Portfolio de ciberseguridad de **Nieves Núñez**, graduada en Ingeniería Informática (UCM). Aquí reúno mis proyectos prácticos, write-ups y apuntes, y enlazo los repositorios donde está cada parte.
 
 **Enfoque actual:** pentesting en máquinas reales (Hack The Box, PortSwigger) y blue team (SOC con Wazuh). Próximo objetivo: certificación **eJPT**.
@@ -28,6 +30,9 @@ Proyectos prácticos en curso (diciembre 2026). Cada uno tendrá su write-up con
 ```
 cybersecurity-portfolio/
 ├── README.md
+├── LICENSE
+├── notes/
+│   └── cs50-cybersecurity/  # Apuntes y reflexión del curso CS50 Cybersecurity (Harvard)
 ├── projects/
 │   └── canarytokens/     # Proyecto 1: trampas digitales
 ├── roadmap/
@@ -37,6 +42,7 @@ cybersecurity-portfolio/
     └── tools.md          # Herramientas por categoría
 ```
 
+- [**notes/**](notes/cs50-cybersecurity/README.md): apuntes de cursos, con transcripción resumida y reflexión propia.
 - [**projects/**](projects/): proyectos prácticos con su write-up.
 - [**roadmap/**](roadmap/README.md): hoja de ruta orientativa con objetivos, proyectos, certificaciones y recursos.
 - [**tools/**](tools/): script para instalar mi entorno de herramientas de ciberseguridad y su documentación.
@@ -48,4 +54,12 @@ cybersecurity-portfolio/
 
 ## Contacto
 
+- Email: [nievesnunez99@gmail.com](mailto:nievesnunez99@gmail.com)
 - GitHub: [@nievesnu](https://github.com/nievesnu)
+
+## Licencia
+
+- Textos, apuntes, write-ups e imágenes: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Puedes reutilizarlos citando la fuente.
+- Código ([`tools/ciberseguridad.sh`](tools/ciberseguridad.sh)): [MIT](tools/LICENSE).
+
+Más detalle en [LICENSE](LICENSE).
