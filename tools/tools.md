@@ -2,16 +2,16 @@
 
 ## Herramientas de Pentesting / CTF
 
-- **dirb** — `https://tools.kali.org/web-applications/dirb` [(tools.kali.org in Bing)](https://www.bing.com/search?q="https%3A%2F%2Ftools.kali.org%2Fweb-applications%2Fdirb")  
+- **dirb** — [https://tools.kali.org/web-applications/dirb](https://tools.kali.org/web-applications/dirb)  
   Escáner de directorios y rutas ocultas en aplicaciones web.
 
 - **john** — [https://www.openwall.com/john/](https://www.openwall.com/john/)  
   Cracker de contraseñas, útil para claves RSA, hashes, etc.
 
-- **john-data** — [https://www.openwall.com/john/](https://www.openwall.com/john/)  
+- **john-data** (se instala con john) — [https://www.openwall.com/john/](https://www.openwall.com/john/)  
   Diccionarios y formatos para John The Ripper.
 
-- **gpg** — [https://gnupg.org/](https://gnupg.org/)  
+- **gpg** (paquete `gnupg`, que incluye también gpg-agent, gpgv y dirmngr) — [https://gnupg.org/](https://gnupg.org/)  
   Criptografía de clave pública, firmas, cifrado de archivos.
 
 - **gpg-agent** — [https://gnupg.org/](https://gnupg.org/)  
@@ -30,6 +30,8 @@
 
 ## Criptografía / Seguridad del sistema
 
+> Estas librerías no se instalan a mano en el script: apt las instala solas como dependencias de las herramientas (GnuPG, John, etc.). Las dejo aquí como referencia de qué hay debajo.
+
 - **libgcrypt20** — [https://gnupg.org/software/libgcrypt/](https://gnupg.org/software/libgcrypt/)  
   Biblioteca criptográfica usada por GPG y otras herramientas.
 
@@ -39,10 +41,10 @@
 - **libfido2-1** — [https://github.com/Yubico/libfido2](https://github.com/Yubico/libfido2)  
   Autenticación FIDO2/WebAuthn.
 
-- **libargon2-1** — `https://github.com/P-H-C/phc-winner-argon2` [(github.com in Bing)](https://www.bing.com/search?q="https%3A%2F%2Fgithub.com%2FP-H-C%2Fphc-winner-argon2")  
+- **libargon2-1** — [https://github.com/P-H-C/phc-winner-argon2](https://github.com/P-H-C/phc-winner-argon2)  
   Algoritmo de hashing seguro para contraseñas.
 
-- **libcrypt1** — `https://man7.org/linux/man-pages/man3/crypt.3.html` [(man7.org in Bing)](https://www.bing.com/search?q="https%3A%2F%2Fman7.org%2Flinux%2Fman-pages%2Fman3%2Fcrypt.3.html")  
+- **libcrypt1** — [https://man7.org/linux/man-pages/man3/crypt.3.html](https://man7.org/linux/man-pages/man3/crypt.3.html)  
   Funciones de hashing y cifrado clásicas.
 
 - **libcryptsetup12** — [https://gitlab.com/cryptsetup/cryptsetup](https://gitlab.com/cryptsetup/cryptsetup)  
@@ -94,7 +96,7 @@
 
 ## Utilidades para CTFs
 
-- **file** — `https://man7.org/linux/man-pages/man1/file.1.html` [(man7.org in Bing)](https://www.bing.com/search?q="https%3A%2F%2Fman7.org%2Flinux%2Fman-pages%2Fman1%2Ffile.1.html")  
+- **file** — [https://man7.org/linux/man-pages/man1/file.1.html](https://man7.org/linux/man-pages/man1/file.1.html)  
   Identificación de tipos de archivo.
 
 - **strings (via binutils)** — [https://www.gnu.org/software/binutils/](https://www.gnu.org/software/binutils/)  
@@ -105,9 +107,8 @@
 
 # Script de instalación de herramientas de ciberseguridad
 
-Aquí está el script donde instalar todas las herramientas:
+Script para instalar todas las herramientas: [`ciberseguridad.sh`](ciberseguridad.sh). Pensado para distribuciones basadas en Debian con apt (Kali, Debian, Ubuntu).
 
-**`tools/ciberseguridad.sh`**
 1. **Descargar el archivo**  
 2. Darle permisos de ejecución:  
    ```bash
