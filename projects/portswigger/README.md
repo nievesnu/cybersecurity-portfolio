@@ -1,5 +1,7 @@
 # PortSwigger Web Security Academy
 
+> 🇬🇧 [English version](en/README.md)
+
 Write-ups de los labs de [PortSwigger Web Security Academy](https://portswigger.net/web-security) que voy completando. Cada write-up explica la vulnerabilidad, el payload usado, por qué funciona y cómo se mitiga.
 
 ## Apuntes
