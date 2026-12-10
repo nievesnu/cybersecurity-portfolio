@@ -1,5 +1,7 @@
 # SQL Injection (SQLi): apuntes de PortSwigger Web Security Academy
 
+> 🇬🇧 [English version](en/README.md)
+
 Resumen de estudio del tema **SQL injection** de la [Web Security Academy](https://portswigger.net/web-security/sql-injection).
 Úsalo como guía rápida y como checklist mientras haces los labs.
 
