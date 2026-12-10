@@ -1,5 +1,7 @@
 # Roadmap de ciberseguridad
 
+> 🇬🇧 [English version](en/README.md)
+
 Hoja de ruta orientativa para seguir aprendiendo con proyectos prácticos y documentados.
 
 **Punto de partida:** fundamentos trabajados en TryHackMe. El siguiente paso es practicar en máquinas reales y montar mi propio laboratorio.

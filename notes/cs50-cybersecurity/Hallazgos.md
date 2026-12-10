@@ -1,5 +1,7 @@
 # Hallazgos y reflexión: el curso frente a la actualidad (diciembre 2026)
 
+> 🇬🇧 [English version](en/Findings.md)
+
 ## La idea central: encarecer el ataque
 La seguridad no es una certeza, no puede ser absoluta. 
 Es importante tenerlo en cuenta para poder marcar el objetivo, que atacar cueste tanto que no compense.

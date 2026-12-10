@@ -1,0 +1,70 @@
+# Cybersecurity roadmap
+
+> 🇪🇸 [Versión en español](../README.md)
+
+An indicative roadmap to keep learning through hands-on, documented projects.
+
+**Starting point:** fundamentals covered on TryHackMe. The next step is practicing on real machines and building my own lab.
+
+**Goals:** finish and document 3 projects, publish write-ups and prepare for the eJPT certification.
+
+---
+
+## Stage 1: detection with digital traps
+
+- [x] [**Project 1, Canarytokens**](../../projects/canarytokens/en/README.md): a document, a URL and a cloned website that alert me when someone touches them
+- [x] Complete the write-up with results and screenshots
+- [ ] Ethical Hacking course (freeCodeCamp), with notes in `/notes`
+
+## Stage 2: pentesting on real machines
+
+- [ ] Linux privilege escalation
+- [ ] Hack The Box: retired machines with write-ups
+- [ ] HTB Academy: introduction to Active Directory
+
+## Stage 3: web security
+
+- [ ] Burp Suite
+- [ ] PortSwigger: SQL injection, XSS and authentication
+- [ ] **Project 2, audit report:** OWASP Juice Shop running locally, with executive summary, findings, risk and remediation
+
+## Stage 4: blue team
+
+- [ ] SOC analyst training
+- [ ] **Project 3, home SOC:** Wazuh server and agent on virtual machines, my own alerts and simulated attacks against my lab
+- [ ] Lab write-up
+
+## Extensions
+
+- PortSwigger: access control, path traversal, command injection and SSRF
+- LetsDefend: blue team cases
+- T-Pot (honeypot) connected to Wazuh
+- SOC tools: Sigma, Suricata, MISP and osquery
+
+## Target certifications
+
+1. **eJPT** (INE Security): entry-level, hands-on certification
+2. **PNPT** (TCM Security): adds Active Directory, OSINT and reporting
+3. **OSCP+** (OffSec): long-term goal
+
+## Resources
+
+- [CS50 Cybersecurity (Harvard)](https://youtu.be/9HOpanT0GRs) · [my notes](../../notes/cs50-cybersecurity/en/README.md)
+- [Ethical Hacking in 15 hours (freeCodeCamp)](https://youtu.be/3Kq1MIfTWCE)
+- [SOC analyst training](https://youtu.be/56NDgBOSpUg)
+- [Linux privilege escalation (The Cyber Mentor)](https://youtu.be/ZTnwg3qCdVM)
+- [Web app pentesting with Burp Suite](https://youtu.be/rae9ZKEeKms)
+- [TryHackMe Pre Security](https://tryhackme.com/path/outline/presecurity) ✅
+- [Hack The Box](https://www.hackthebox.com/) · [HTB Academy](https://academy.hackthebox.com/)
+- [PortSwigger Web Security Academy](https://portswigger.net/web-security)
+- [LetsDefend](https://letsdefend.io)
+- [Canarytokens](https://github.com/thinkst/canarytokens) · [Wazuh](https://github.com/wazuh/wazuh) · [OWASP Juice Shop](https://github.com/juice-shop/juice-shop) · [T-Pot](https://github.com/telekom-security/tpotce)
+
+## Future project ideas
+
+- Real-time threat monitor (Go backend and WebSockets)
+- Software HSM emulator
+
+## Ethics
+
+I only attack my own machines or authorized labs, and I only publish write-ups of retired machines, without flags.

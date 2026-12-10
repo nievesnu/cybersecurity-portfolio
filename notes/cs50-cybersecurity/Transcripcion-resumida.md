@@ -1,5 +1,7 @@
 # [CS50 Cybersecurity – Full Course](https://www.youtube.com/watch?v=9HOpanT0GRs) Transcripción resumida
 
+> 🇬🇧 [English version](en/Transcript-summary.md)
+
 ## Índice
 
 1. [Introducción](#000--311--introducción)
