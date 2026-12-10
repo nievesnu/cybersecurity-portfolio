@@ -16,8 +16,8 @@ Este es el único sitio donde llevo el progreso de los labs.
 
 | # | Lab | Nivel | Estado | Write-up |
 |---|-----|-------|--------|----------|
-| 1 | SQL injection vulnerability in WHERE clause allowing retrieval of hidden data | Apprentice | Pendiente | - |
-| 2 | SQL injection vulnerability allowing login bypass | Apprentice | Pendiente | - |
+| 1 | SQL injection vulnerability in WHERE clause allowing retrieval of hidden data | Apprentice | Completado | [Lab 1](sql-injection/lab1/README.md) |
+| 2 | SQL injection vulnerability allowing login bypass | Apprentice | Completado | [Lab 2](sql-injection/lab2/README.md) |
 | 3 | UNION attacks (varios) | Practitioner | Pendiente | - |
 | 4 | Examining the database (varios) | Practitioner | Pendiente | - |
 | 5 | Blind SQL injection (varios) | Practitioner | Pendiente | - |
