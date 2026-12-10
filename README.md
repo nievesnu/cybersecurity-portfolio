@@ -1,5 +1,7 @@
 # Cybersecurity Portfolio
 
+> 🇬🇧 [English version](en/README.md)
+
 > **English summary:** Cybersecurity portfolio of Nieves Núñez, Computer Engineering graduate (UCM). It collects hands-on projects, write-ups and study notes, currently focused on pentesting (Hack The Box, PortSwigger) and blue team work (a home SOC with Wazuh), with the eJPT certification as the next goal. Content is written in Spanish.
 
 Portfolio de ciberseguridad de **Nieves Núñez**, graduada en Ingeniería Informática (UCM). Aquí reúno mis proyectos prácticos, write-ups y apuntes, y enlazo los repositorios donde está cada parte.
