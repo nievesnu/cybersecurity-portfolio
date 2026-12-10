@@ -25,7 +25,13 @@ Hoja de ruta orientativa para seguir aprendiendo con proyectos prácticos y docu
 ## Etapa 3: seguridad web
 
 - [ ] Burp Suite
-- [ ] PortSwigger: SQL injection, XSS y autenticación
+- [ ] [PortSwigger](../projects/portswigger/README.md): SQL injection, XSS y autenticación
+  - [x] [Apuntes de SQL injection](../projects/portswigger/sql-injection/README.md): detección, tipos de ataque, prevención y ruta de labs
+  - [x] [Lab 1: SQL injection en la cláusula WHERE para obtener datos ocultos](../projects/portswigger/sql-injection/lab1/README.md)
+  - [x] [Lab 2: SQL injection que permite saltarse el login](../projects/portswigger/sql-injection/lab2/README.md)
+  - [ ] Resto de labs de SQL injection: UNION, examinar la base de datos y blind
+  - [ ] XSS
+  - [ ] Autenticación
 - [ ] **Proyecto 2, informe de auditoría:** OWASP Juice Shop en local, con resumen ejecutivo, hallazgos, riesgo y solución
 
 ## Etapa 4: blue team
