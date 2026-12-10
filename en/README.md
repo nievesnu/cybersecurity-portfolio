@@ -1,0 +1,67 @@
+# Cybersecurity Portfolio
+
+> 🇪🇸 [Versión en español](../README.md)
+
+Cybersecurity portfolio of **Nieves Núñez**, Computer Engineering graduate (UCM). Here I gather my hands-on projects, write-ups and notes, and link the repositories where each part lives.
+
+**Current focus:** pentesting on real machines (Hack The Box, PortSwigger) and blue team (SOC with Wazuh). Next goal: **eJPT** certification.
+
+## Repositories
+
+| Repository | Content |
+|---|---|
+| [tryhackme-writeups](https://github.com/nievesnu/tryhackme-writeups) | TryHackMe write-ups: Pre Security, Cyber Security 101 and OSINT/CTF challenges (hidden flags) |
+| [overthewire-bandit](https://github.com/nievesnu/overthewire-bandit) | OverTheWire Bandit write-ups: Linux command line, SSH and file handling |
+| [a-dark-room-security-analysis](https://github.com/nievesnu/a-dark-room-security-analysis) | Client-side security analysis of the web game *A Dark Room*: reverse engineering, state manipulation and logic abuse |
+| [cisco-netacad-cybersecurity](https://github.com/nievesnu/cisco-netacad-cybersecurity) | Cisco NetAcad: Introduction to Cybersecurity (certificate) and Endpoint Security |
+| [microsoft-sc900-notes](https://github.com/nievesnu/microsoft-sc900-notes) | Microsoft SC-900 notes: security, compliance and identity, Zero Trust and GRC |
+
+## Projects
+
+Hands-on projects in progress (December 2026). Each one will get its write-up with screenshots when it's finished.
+
+- [x] **[Digital traps with Canarytokens](../projects/canarytokens/en/README.md):** detecting intruders with decoy documents, URLs and credentials
+- [ ] **Sample web audit report:** audit of OWASP Juice Shop with executive summary, findings, risk and remediation
+- [ ] **Home SOC with Wazuh:** server and agent on virtual machines, alerts and simulated attacks against my own lab
+- [ ] **Hack The Box write-ups:** retired Medium machines
+
+## In this repository
+
+```
+cybersecurity-portfolio/
+├── README.md
+├── LICENSE
+├── notes/
+│   └── cs50-cybersecurity/   # Notes and reflection on the CS50 Cybersecurity course (Harvard)
+├── projects/
+│   └── canarytokens/         # Project 1: digital traps
+├── roadmap/
+│   └── README.md             # Learning plan (December 2026 → January 2027)
+└── tools/
+    ├── ciberseguridad.sh     # Tool installation script
+    └── tools.md              # Tools by category
+```
+
+Each folder has an `en/` subfolder with the English version of its documents.
+
+- [**notes/**](../notes/cs50-cybersecurity/en/README.md): course notes, with a summarized transcript and my own reflection.
+- [**projects/**](../projects/): hands-on projects with their write-ups.
+- [**roadmap/**](../roadmap/en/README.md): indicative roadmap with goals, projects, certifications and resources.
+- [**tools/**](../tools/en/tools.md): script to install my cybersecurity tool environment, and its documentation.
+
+## Ethics
+
+- I only publish write-ups of **retired** machines and challenges, or of ones whose rules allow it, without flags.
+- I only attack **my own machines or authorized labs**.
+
+## Contact
+
+- Email: [nievesnunez99@gmail.com](mailto:nievesnunez99@gmail.com)
+- GitHub: [@nievesnu](https://github.com/nievesnu)
+
+## License
+
+- Texts, notes, write-ups and images: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You can reuse them with attribution.
+- Code ([`tools/ciberseguridad.sh`](../tools/ciberseguridad.sh)): [MIT](../tools/LICENSE).
+
+More details in [LICENSE](../LICENSE).
