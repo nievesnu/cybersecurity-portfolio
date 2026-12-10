@@ -1,5 +1,7 @@
 # CS50 Cybersecurity (Harvard)
 
+> 🇬🇧 [English version](en/README.md)
+
 - **Curso:** [CS50 Cybersecurity – Full Course](https://www.youtube.com/watch?v=9HOpanT0GRs) (vídeo completo en YouTube)
 - **Profesor:** David Malan (Harvard)
 - **Duración:** 7 h 44 min, en 5 bloques
