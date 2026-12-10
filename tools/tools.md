@@ -1,5 +1,7 @@
 # Paquetes de Ciberseguridad / Criptografía
 
+> 🇬🇧 [English version](en/tools.md)
+
 ## Herramientas de Pentesting / CTF
 
 - **dirb** — [https://tools.kali.org/web-applications/dirb](https://tools.kali.org/web-applications/dirb)  
