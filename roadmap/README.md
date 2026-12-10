@@ -14,11 +14,12 @@ Hoja de ruta orientativa para seguir aprendiendo con proyectos prácticos y docu
 
 - [x] [**Proyecto 1, Canarytokens**](../projects/canarytokens/README.md): documento, URL y web clonada que avisan cuando alguien las toca
 - [x] Completar el write-up con resultados y capturas
-- [ ] Curso de Ethical Hacking (freeCodeCamp), con apuntes en `/notes`
+- [ ] Cisco Ethical Hacker (NetAcad, 70 h, 34 labs) → Certificado de Cisco en Hacking Ético
 
 ## Etapa 2: pentesting en máquinas reales
 
 - [ ] Escalada de privilegios en Linux
+- [ ] Hack The Box: máquinas Easy
 - [ ] Hack The Box: máquinas retiradas con write-up
 - [ ] HTB Academy: introducción a Active Directory
 
@@ -29,14 +30,14 @@ Hoja de ruta orientativa para seguir aprendiendo con proyectos prácticos y docu
   - [x] [Apuntes de SQL injection](../projects/portswigger/sql-injection/README.md): detección, tipos de ataque, prevención y ruta de labs
   - [x] [Lab 1: SQL injection en la cláusula WHERE para obtener datos ocultos](../projects/portswigger/sql-injection/lab1/README.md)
   - [x] [Lab 2: SQL injection que permite saltarse el login](../projects/portswigger/sql-injection/lab2/README.md)
-  - [ ] Resto de labs de SQL injection: UNION, examinar la base de datos y blind
+  - [ ] Resto de labs de SQL injection: UNION, examinar la base de datos y blind (nivel Practitioner, con Burp Suite)
   - [ ] XSS
   - [ ] Autenticación
 - [ ] **Proyecto 2, informe de auditoría:** OWASP Juice Shop en local, con resumen ejecutivo, hallazgos, riesgo y solución
 
 ## Etapa 4: blue team
 
-- [ ] Formación de analista SOC
+- [ ] Formación de analista SOC (después de Cisco)
 - [ ] **Proyecto 3, SOC en casa:** servidor y agente de Wazuh en máquinas virtuales, alertas propias y ataques simulados contra mi laboratorio
 - [ ] Write-up del laboratorio
 
@@ -49,14 +50,16 @@ Hoja de ruta orientativa para seguir aprendiendo con proyectos prácticos y docu
 
 ## Certificaciones objetivo
 
-1. **eJPT** (INE Security): certificación de entrada, práctica
-2. **PNPT** (TCM Security): añade Active Directory, OSINT e informe
-3. **OSCP+** (OffSec): objetivo a largo plazo
+1. **Certificado de Cisco en Hacking Ético** (Cisco NetAcad)
+2. **eJPT** (INE Security): certificación de entrada, práctica
+3. **PNPT** (TCM Security): añade Active Directory, OSINT e informe
+4. **OSCP+** (OffSec): objetivo a largo plazo
 
 ## Recursos
 
-- [CS50 Cybersecurity (Harvard)](https://youtu.be/9HOpanT0GRs) · [mis apuntes](../notes/cs50-cybersecurity/README.md)
-- [Ethical Hacking en 15 h (freeCodeCamp)](https://youtu.be/3Kq1MIfTWCE)
+- [CS50 Cybersecurity (Harvard)](../notes/cs50-cybersecurity/) ✅
+- [Ethical Hacking en 15 h (freeCodeCamp)](https://youtu.be/3Kq1MIfTWCE) (opcional)
+- Cisco Ethical Hacker (NetAcad)
 - [Formación de analista SOC](https://youtu.be/56NDgBOSpUg)
 - [Linux privilege escalation (The Cyber Mentor)](https://youtu.be/ZTnwg3qCdVM)
 - [Web app pentesting con Burp Suite](https://youtu.be/rae9ZKEeKms)
