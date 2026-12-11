@@ -33,10 +33,11 @@ Hands-on projects in progress (December 2026). Each one will get its write-up wi
 | Course | Provider | Status |
 |---|---|---|
 | [Introduction to Cybersecurity](https://github.com/nievesnu/cisco-netacad-cybersecurity) | Cisco NetAcad | ✅ Certificate |
+| [SC-900: Security, Compliance and Identity Fundamentals](https://github.com/nievesnu/microsoft-sc900-notes) | Microsoft Learn | 📝 Training and notes |
 | [CS50 Cybersecurity](../notes/cs50-cybersecurity/en/README.md) | Harvard | ✅ Completed |
-| [Pre Security](https://tryhackme.com/path/outline/presecurity) | TryHackMe | ✅ Completed |
-| [HR Cyber Academy](https://www.deloitte.com/ce/en/services/consulting/solutions/hr-cyber-academy-with-you-on-your-cyber-journey.html) | Deloitte | ✅ Completed |
-| [Cyber Simulation-in-a-box](https://www.deloitte.com/cy/en/services/consulting-risk/services/cyber-simulation-in-a-box.html) | Deloitte | ✅ Completed |
+| [Pre Security](https://github.com/nievesnu/tryhackme-writeups) | TryHackMe | ✅ Completed |
+| [HR Cyber Academy](https://www.deloitte.com/ce/en/services/consulting/solutions/hr-cyber-academy-with-you-on-your-cyber-journey.html) | Deloitte | ⏳ Pending |
+| [Cyber Simulation-in-a-box](https://www.deloitte.com/cy/en/services/consulting-risk/services/cyber-simulation-in-a-box.html) | Deloitte | ⏳ Pending |
 
 ### AI and data
 
@@ -47,8 +48,8 @@ Hands-on projects in progress (December 2026). Each one will get its write-up wi
 | [Building effective human-agent teams (beta)](https://academy.claude.com/badges/0c1cce75-d8c1-4819-ae03-6bb49afe53c1) | Anthropic Academy | ✅ Badge (Dec 10, 2026) |
 | [AI Fluency: Framework and foundations](https://academy.claude.com/courses/ai-fluency-framework-foundations) | Anthropic Academy | In progress (5/15) |
 | [Claude Code in Action](https://academy.claude.com/courses/claude-code-in-action) | Anthropic Academy | In progress |
-| [Getting Started with Data](https://www.credly.com/org/ibm-skillsbuild/badge/getting-started-with-data) | IBM SkillsBuild | ✅ Completed |
-| [Fundamentals of generative AI](https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/) | Microsoft Learn | ✅ Completed |
+| [Getting Started with Data](https://www.credly.com/org/ibm-skillsbuild/badge/getting-started-with-data) | IBM SkillsBuild | ⏳ Pending |
+| [Fundamentals of generative AI](https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/) | Microsoft Learn | ⏳ Pending |
 
 ## In this repository
 
