@@ -30,7 +30,8 @@ Hoja de ruta orientativa para seguir aprendiendo con proyectos prácticos y docu
   - [x] [Apuntes de SQL injection](../projects/portswigger/sql-injection/README.md): detección, tipos de ataque, prevención y ruta de labs
   - [x] [Lab 1: SQL injection en la cláusula WHERE para obtener datos ocultos](../projects/portswigger/sql-injection/lab1/README.md)
   - [x] [Lab 2: SQL injection que permite saltarse el login](../projects/portswigger/sql-injection/lab2/README.md)
-  - [ ] Resto de labs de SQL injection: UNION, examinar la base de datos y blind (nivel Practitioner, con Burp Suite)
+- [x] [Lab 3: SQL injection para consultar el tipo y la versión de la base de datos en Oracle](../projects/portswigger/sql-injection/lab3/README.md)
+  - [ ] Resto de labs de SQL injection: UNION, el resto de examinar la base de datos y blind (nivel Practitioner, con Burp Suite)
   - [ ] XSS
   - [ ] Autenticación
 - [ ] **Proyecto 2, informe de auditoría:** OWASP Juice Shop en local, con resumen ejecutivo, hallazgos, riesgo y solución
