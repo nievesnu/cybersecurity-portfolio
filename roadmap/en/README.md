@@ -29,7 +29,8 @@ An indicative roadmap to keep learning through hands-on, documented projects.
   - [x] [SQL injection notes](../../projects/portswigger/sql-injection/en/README.md): detection, attack types, prevention and lab path
   - [x] [Lab 1: SQL injection in the WHERE clause to retrieve hidden data](../../projects/portswigger/sql-injection/lab1/README.md) (in Spanish)
   - [x] [Lab 2: SQL injection allowing login bypass](../../projects/portswigger/sql-injection/lab2/README.md) (in Spanish)
-  - [ ] Remaining SQL injection labs: UNION, examining the database and blind
+- [x] [Lab 3: SQL injection attack, querying the database type and version on Oracle](../../projects/portswigger/sql-injection/lab3/README.md) (in Spanish)
+  - [ ] Remaining SQL injection labs: UNION, the rest of examining the database, and blind
   - [ ] XSS
   - [ ] Authentication
 - [ ] **Project 2, audit report:** OWASP Juice Shop running locally, with executive summary, findings, risk and remediation
