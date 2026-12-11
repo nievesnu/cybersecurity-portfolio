@@ -38,8 +38,6 @@ Proyectos prácticos en curso (diciembre 2026). Cada uno tendrá su write-up con
 | [SC-900: Security, Compliance and Identity Fundamentals](https://github.com/nievesnu/microsoft-sc900-notes) | Microsoft Learn | 📝 Formación y apuntes |
 | [CS50 Cybersecurity](notes/cs50-cybersecurity/README.md) | Harvard | ✅ Completado |
 | [Pre Security](https://github.com/nievesnu/tryhackme-writeups) | TryHackMe | ✅ Completado |
-| [HR Cyber Academy](https://www.deloitte.com/ce/en/services/consulting/solutions/hr-cyber-academy-with-you-on-your-cyber-journey.html) | Deloitte | ⏳ Pendiente |
-| [Cyber Simulation-in-a-box](https://www.deloitte.com/cy/en/services/consulting-risk/services/cyber-simulation-in-a-box.html) | Deloitte | ⏳ Pendiente |
 
 ### IA y datos
 
