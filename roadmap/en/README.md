@@ -46,6 +46,7 @@ An indicative roadmap to keep learning through hands-on, documented projects.
 
 - PortSwigger: access control, path traversal, command injection and SSRF
 - LetsDefend: blue team cases
+- [IBM SkillsBuild: Getting Started with Data](https://www.credly.com/org/ibm-skillsbuild/badge/getting-started-with-data) (3 h, free): data analysis fundamentals, useful for analyzing alerts in the SOC
 - T-Pot (honeypot) connected to Wazuh
 - SOC tools: Sigma, Suricata, MISP and osquery
 
