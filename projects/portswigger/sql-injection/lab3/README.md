@@ -3,7 +3,9 @@
 > **Lab de PortSwigger Web Security Academy** · Categoría: SQL injection · Dificultad: *Practitioner*
 > Estado: ✅ **Resuelto**
 
-🔗 Lab original: https://portswigger.net/web-security/sql-injection/examining-the-database/lab-querying-database-version-oracle
+<img width="541" height="129" alt="image" src="https://github.com/user-attachments/assets/57eac348-5515-49de-ada5-9b5f61295e33" />
+
+🔗 [Lab original](https://portswigger.net/web-security/sql-injection/examining-the-database/lab-querying-database-version-oracle)
 
 ---
 
