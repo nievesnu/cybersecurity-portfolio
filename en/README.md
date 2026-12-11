@@ -36,8 +36,6 @@ Hands-on projects in progress (December 2026). Each one will get its write-up wi
 | [SC-900: Security, Compliance and Identity Fundamentals](https://github.com/nievesnu/microsoft-sc900-notes) | Microsoft Learn | 📝 Training and notes |
 | [CS50 Cybersecurity](../notes/cs50-cybersecurity/en/README.md) | Harvard | ✅ Completed |
 | [Pre Security](https://github.com/nievesnu/tryhackme-writeups) | TryHackMe | ✅ Completed |
-| [HR Cyber Academy](https://www.deloitte.com/ce/en/services/consulting/solutions/hr-cyber-academy-with-you-on-your-cyber-journey.html) | Deloitte | ⏳ Pending |
-| [Cyber Simulation-in-a-box](https://www.deloitte.com/cy/en/services/consulting-risk/services/cyber-simulation-in-a-box.html) | Deloitte | ⏳ Pending |
 
 ### AI and data
 
