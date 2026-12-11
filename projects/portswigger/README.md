@@ -18,18 +18,29 @@ Este es el único sitio donde llevo el progreso de los labs.
 |---|-----|-------|--------|----------|
 | 1 | SQL injection vulnerability in WHERE clause allowing retrieval of hidden data | Apprentice | Completado | [Lab 1](sql-injection/lab1/README.md) |
 | 2 | SQL injection vulnerability allowing login bypass | Apprentice | Completado | [Lab 2](sql-injection/lab2/README.md) |
-| 3 | UNION attacks (varios) | Practitioner | Pendiente | - |
-| 4 | Examining the database (varios) | Practitioner | Pendiente | - |
-| 5 | Blind SQL injection (varios) | Practitioner | Pendiente | - |
-| 6 | SQL injection with filter bypass via XML encoding | Practitioner | Pendiente | - |
+| 3 | SQL injection attack, querying the database type and version on Oracle | Practitioner | Completado | [Lab 3](sql-injection/lab3/README.md) |
+| 4 | UNION attacks (varios) | Practitioner | Pendiente | - |
+| 5 | Examining the database (resto) | Practitioner | Pendiente | - |
+| 6 | Blind SQL injection (varios) | Practitioner | Pendiente | - |
+| 7 | SQL injection with filter bypass via XML encoding | Practitioner | Pendiente | - |
 
 ## Estructura
 
 ```
 projects/portswigger/
 ├── README.md          # este índice y el progreso
+├── en/
+│   └── README.md      # este índice, en inglés
 └── sql-injection/
-    └── README.md      # apuntes de SQL injection
+    ├── README.md      # apuntes de SQL injection
+    ├── en/
+    │   └── README.md  # apuntes de SQL injection, en inglés
+    ├── lab1/
+    │   └── README.md  # write-up: datos ocultos en la cláusula WHERE
+    ├── lab2/
+    │   └── README.md  # write-up: bypass del login
+    └── lab3/
+        └── README.md  # write-up: tipo y versión de la base de datos (Oracle)
 ```
 
 ## Ética
