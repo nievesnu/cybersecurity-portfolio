@@ -21,8 +21,14 @@ projects/portswigger/
 │   └── README.md      # this index, in English
 └── sql-injection/
     ├── README.md      # SQL injection notes (Spanish)
-    └── en/
-        └── README.md  # SQL injection notes, in English
+    ├── en/
+    │   └── README.md  # SQL injection notes, in English
+    ├── lab1/
+    │   └── README.md  # write-up: hidden data in the WHERE clause (Spanish)
+    ├── lab2/
+    │   └── README.md  # write-up: login bypass (Spanish)
+    └── lab3/
+        └── README.md  # write-up: database type and version on Oracle (Spanish)
 ```
 
 ## Ethics
