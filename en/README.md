@@ -26,6 +26,30 @@ Hands-on projects in progress (December 2026). Each one will get its write-up wi
 - [ ] **Home SOC with Wazuh:** server and agent on virtual machines, alerts and simulated attacks against my own lab
 - [ ] **Hack The Box write-ups:** retired Medium machines
 
+## Training and certifications
+
+### Cybersecurity
+
+| Course | Provider | Status |
+|---|---|---|
+| [Introduction to Cybersecurity](https://github.com/nievesnu/cisco-netacad-cybersecurity) | Cisco NetAcad | ✅ Certificate |
+| [CS50 Cybersecurity](../notes/cs50-cybersecurity/en/README.md) | Harvard | ✅ Completed |
+| [Pre Security](https://tryhackme.com/path/outline/presecurity) | TryHackMe | ✅ Completed |
+| [HR Cyber Academy](https://www.deloitte.com/ce/en/services/consulting/solutions/hr-cyber-academy-with-you-on-your-cyber-journey.html) | Deloitte | ✅ Completed |
+| [Cyber Simulation-in-a-box](https://www.deloitte.com/cy/en/services/consulting-risk/services/cyber-simulation-in-a-box.html) | Deloitte | ✅ Completed |
+
+### AI and data
+
+| Course | Provider | Status |
+|---|---|---|
+| [Claude 101](https://academy.claude.com/badges/1f6fbfbf-aea4-4ed2-beb7-34acdd08264e) | Anthropic Academy | ✅ Badge (Dec 5, 2026) |
+| [Claude Code 101](https://academy.claude.com/badges/4bdb650f-09e5-461f-8bc6-80dba272f38f) | Anthropic Academy | ✅ Badge (Dec 10, 2026) |
+| [Building effective human-agent teams (beta)](https://academy.claude.com/badges/0c1cce75-d8c1-4819-ae03-6bb49afe53c1) | Anthropic Academy | ✅ Badge (Dec 10, 2026) |
+| [AI Fluency: Framework and foundations](https://academy.claude.com/courses/ai-fluency-framework-foundations) | Anthropic Academy | In progress (5/15) |
+| [Claude Code in Action](https://academy.claude.com/courses/claude-code-in-action) | Anthropic Academy | In progress |
+| [Getting Started with Data](https://www.credly.com/org/ibm-skillsbuild/badge/getting-started-with-data) | IBM SkillsBuild | ✅ Completed |
+| [Fundamentals of generative AI](https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/) | Microsoft Learn | ✅ Completed |
+
 ## In this repository
 
 ```
