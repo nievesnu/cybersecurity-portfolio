@@ -21,6 +21,7 @@ Cybersecurity portfolio of **Nieves Núñez**, Computer Engineering graduate (UC
 Hands-on projects in progress (December 2026). Each one will get its write-up with screenshots when it's finished.
 
 - [x] **[Digital traps with Canarytokens](../projects/canarytokens/en/README.md):** detecting intruders with decoy documents, URLs and credentials
+- [ ] **[PortSwigger Web Security Academy labs](../projects/portswigger/en/README.md):** SQL injection write-ups (3 labs solved: hidden data, login bypass and database version on Oracle) and topic notes
 - [ ] **Sample web audit report:** audit of OWASP Juice Shop with executive summary, findings, risk and remediation
 - [ ] **Home SOC with Wazuh:** server and agent on virtual machines, alerts and simulated attacks against my own lab
 - [ ] **Hack The Box write-ups:** retired Medium machines
@@ -31,10 +32,12 @@ Hands-on projects in progress (December 2026). Each one will get its write-up wi
 cybersecurity-portfolio/
 ├── README.md
 ├── LICENSE
+├── en/                       # English version of this README
 ├── notes/
 │   └── cs50-cybersecurity/   # Notes and reflection on the CS50 Cybersecurity course (Harvard)
 ├── projects/
-│   └── canarytokens/         # Project 1: digital traps
+│   ├── canarytokens/         # Project 1: digital traps
+│   └── portswigger/          # PortSwigger lab write-ups and SQL injection notes
 ├── roadmap/
 │   └── README.md             # Learning plan (December 2026 → January 2027)
 └── tools/
@@ -42,10 +45,10 @@ cybersecurity-portfolio/
     └── tools.md              # Tools by category
 ```
 
-Each folder has an `en/` subfolder with the English version of its documents.
+Each folder has an `en/` subfolder with the English version of its documents (lab write-ups are only in Spanish).
 
 - [**notes/**](../notes/cs50-cybersecurity/en/README.md): course notes, with a summarized transcript and my own reflection.
-- [**projects/**](../projects/): hands-on projects with their write-ups.
+- [**projects/**](../projects/): hands-on projects with their write-ups, and the [PortSwigger labs](../projects/portswigger/en/README.md) with their progress.
 - [**roadmap/**](../roadmap/en/README.md): indicative roadmap with goals, projects, certifications and resources.
 - [**tools/**](../tools/en/tools.md): script to install my cybersecurity tool environment, and its documentation.
 
