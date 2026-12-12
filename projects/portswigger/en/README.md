@@ -7,6 +7,8 @@ Write-ups of the [PortSwigger Web Security Academy](https://portswigger.net/web-
 ## Notes
 
 - [SQL injection](../sql-injection/en/README.md): detection, attack types, prevention and lab path.
+- [Cross-site scripting (XSS)](../xss/en/README.md): types (reflected, stored and DOM), how to find it, prevention and lab path.
+- [Authentication](../authentication/en/README.md): factors, how flaws arise, where to look for them, how to defend and lab path.
 
 ## Progress
 
@@ -19,6 +21,16 @@ projects/portswigger/
 ├── README.md          # index and progress (Spanish)
 ├── en/
 │   └── README.md      # this index, in English
+├── authentication/
+│   ├── README.md      # authentication notes (Spanish)
+│   ├── en/
+│   │   └── README.md  # authentication notes, in English
+│   └── labs/          # authentication lab write-ups (Spanish)
+├── xss/
+│   ├── README.md      # XSS notes (Spanish)
+│   ├── en/
+│   │   └── README.md  # XSS notes, in English
+│   └── labs/          # XSS lab write-ups (Spanish)
 └── sql-injection/
     ├── README.md      # SQL injection notes (Spanish)
     ├── en/
