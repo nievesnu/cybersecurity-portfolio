@@ -21,7 +21,7 @@ Cybersecurity portfolio of **Nieves Núñez**, Computer Engineering graduate (UC
 Hands-on projects in progress (December 2026). Each one will get its write-up with screenshots when it's finished.
 
 - [x] **[Digital traps with Canarytokens](../projects/canarytokens/en/README.md):** detecting intruders with decoy documents, URLs and credentials
-- [ ] **[PortSwigger Web Security Academy labs](../projects/portswigger/en/README.md):** SQL injection write-ups (3 labs solved: hidden data, login bypass and database version on Oracle) and topic notes
+- [ ] **[PortSwigger Web Security Academy labs](../projects/portswigger/en/README.md):** SQL injection write-ups (3 labs solved: hidden data, login bypass and database version on Oracle) and notes on SQL injection, XSS and authentication
 - [ ] **Sample web audit report:** audit of OWASP Juice Shop with executive summary, findings, risk and remediation
 - [ ] **Home SOC with Wazuh:** server and agent on virtual machines, alerts and simulated attacks against my own lab
 - [ ] **Hack The Box write-ups:** retired Medium machines
@@ -60,7 +60,7 @@ cybersecurity-portfolio/
 │   └── cs50-cybersecurity/   # Notes and reflection on the CS50 Cybersecurity course (Harvard)
 ├── projects/
 │   ├── canarytokens/         # Project 1: digital traps
-│   └── portswigger/          # PortSwigger lab write-ups and SQL injection notes
+│   └── portswigger/          # PortSwigger labs and notes on SQL injection, XSS and authentication
 ├── roadmap/
 │   └── README.md             # Learning plan (December 2026 → January 2027)
 └── tools/
