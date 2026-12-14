@@ -44,10 +44,14 @@ Hands-on projects in progress (December 2026). Each one will get its write-up wi
 | [Claude 101](https://academy.claude.com/badges/1f6fbfbf-aea4-4ed2-beb7-34acdd08264e) | Anthropic Academy | ✅ Badge (Dec 5, 2026) |
 | [Claude Code 101](https://academy.claude.com/badges/4bdb650f-09e5-461f-8bc6-80dba272f38f) | Anthropic Academy | ✅ Badge (Dec 10, 2026) |
 | [Building effective human-agent teams (beta)](https://academy.claude.com/badges/0c1cce75-d8c1-4819-ae03-6bb49afe53c1) | Anthropic Academy | ✅ Badge (Dec 10, 2026) |
-| [AI Fluency: Framework and foundations](https://academy.claude.com/courses/ai-fluency-framework-foundations) | Anthropic Academy | In progress (5/15) |
-| [Claude Code in Action](https://academy.claude.com/courses/claude-code-in-action) | Anthropic Academy | In progress |
+| [AI Fluency: Framework and foundations](https://academy.claude.com/badges/de297b4b-62b8-448c-b9e6-9d5f7ffe7e37) | Anthropic Academy | ✅ Badge (Dec 14, 2026) |
+| [Claude Code in Action](https://academy.claude.com/badges/7f613fd2-5142-4344-b071-ce744df3f570) | Anthropic Academy | ✅ Badge (Dec 14, 2026) |
 | [Getting Started with Data](https://www.credly.com/org/ibm-skillsbuild/badge/getting-started-with-data) | IBM SkillsBuild | ⏳ Pending |
 | [Fundamentals of generative AI](../notes/fundamentals-generative-ai/en/README.md) | Microsoft Learn | ✅ [Achievement](https://learn.microsoft.com/api/achievements/share/es-es/NievesNez-5711/FP75YBCX?sharingId=A45009EBB7C60B27) (Dec 14, 2026) |
+
+Anthropic Academy badges (each one links to its verification page in the table):
+
+<img src="../img/insignias-anthropic-academy.png" width="600" alt="Anthropic Academy badges: Claude 101, Claude Code 101, Building effective human-agent teams, AI Fluency and Claude Code in Action">
 
 ## In this repository
 
@@ -56,6 +60,7 @@ cybersecurity-portfolio/
 ├── README.md
 ├── LICENSE
 ├── en/                       # English version of this README
+├── img/                      # README images (badges)
 ├── notes/
 │   ├── cs50-cybersecurity/   # Notes and reflection on the CS50 Cybersecurity course (Harvard)
 │   └── fundamentals-generative-ai/  # Notes on the generative AI and agents module (Microsoft Learn)
