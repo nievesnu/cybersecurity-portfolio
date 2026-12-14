@@ -35,6 +35,7 @@ Proyectos prácticos en curso (diciembre 2026). Cada uno tendrá su write-up con
 | Curso | Entidad | Estado |
 |---|---|---|
 | [Introduction to Cybersecurity](https://github.com/nievesnu/cisco-netacad-cybersecurity) | Cisco NetAcad | ✅ Certificado |
+| [Hacker ético (Ethical Hacker)](notes/ethical-hacker/README.md) | Cisco NetAcad | 🔄 En curso (Módulo 1) |
 | [SC-900: Security, Compliance and Identity Fundamentals](https://github.com/nievesnu/microsoft-sc900-notes) | Microsoft Learn | 📝 Formación y apuntes |
 | [CS50 Cybersecurity](notes/cs50-cybersecurity/README.md) | Harvard | ✅ Completado |
 | [Pre Security](https://github.com/nievesnu/tryhackme-writeups) | TryHackMe | ✅ Completado |
@@ -65,6 +66,7 @@ cybersecurity-portfolio/
 ├── img/                 # Imágenes del README (insignias)
 ├── notes/
 │   ├── cs50-cybersecurity/  # Apuntes y reflexión del curso CS50 Cybersecurity (Harvard)
+│   ├── ethical-hacker/      # Apuntes del curso Ethical Hacker (Cisco NetAcad)
 │   └── fundamentals-generative-ai/  # Apuntes del módulo de IA generativa y agentes (Microsoft Learn)
 ├── projects/
 │   ├── canarytokens/     # Proyecto 1: trampas digitales
@@ -78,7 +80,7 @@ cybersecurity-portfolio/
 
 Cada carpeta tiene una subcarpeta `en/` con la versión en inglés de sus documentos (los write-ups de los labs están solo en español).
 
-- [**notes/**](notes/): apuntes de cursos: [CS50 Cybersecurity](notes/cs50-cybersecurity/README.md) (con transcripción resumida y reflexión propia) y [Fundamentals of generative AI](notes/fundamentals-generative-ai/README.md).
+- [**notes/**](notes/): apuntes de cursos: [CS50 Cybersecurity](notes/cs50-cybersecurity/README.md) (con transcripción resumida y reflexión propia), [Ethical Hacker](notes/ethical-hacker/README.md) (Cisco NetAcad) y [Fundamentals of generative AI](notes/fundamentals-generative-ai/README.md).
 - [**projects/**](projects/): proyectos prácticos con su write-up, y los [labs de PortSwigger](projects/portswigger/README.md) con su progreso.
 - [**roadmap/**](roadmap/README.md): hoja de ruta orientativa con objetivos, proyectos, certificaciones y recursos.
 - [**tools/**](tools/): script para instalar mi entorno de herramientas de ciberseguridad y su documentación.
