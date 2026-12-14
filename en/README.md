@@ -47,7 +47,7 @@ Hands-on projects in progress (December 2026). Each one will get its write-up wi
 | [AI Fluency: Framework and foundations](https://academy.claude.com/courses/ai-fluency-framework-foundations) | Anthropic Academy | In progress (5/15) |
 | [Claude Code in Action](https://academy.claude.com/courses/claude-code-in-action) | Anthropic Academy | In progress |
 | [Getting Started with Data](https://www.credly.com/org/ibm-skillsbuild/badge/getting-started-with-data) | IBM SkillsBuild | ⏳ Pending |
-| [Fundamentals of generative AI](https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/) | Microsoft Learn | ⏳ Pending |
+| [Fundamentals of generative AI](../notes/fundamentals-generative-ai/en/README.md) | Microsoft Learn | ✅ [Achievement](https://learn.microsoft.com/api/achievements/share/es-es/NievesNez-5711/FP75YBCX?sharingId=A45009EBB7C60B27) (Dec 14, 2026) |
 
 ## In this repository
 
@@ -57,7 +57,8 @@ cybersecurity-portfolio/
 ├── LICENSE
 ├── en/                       # English version of this README
 ├── notes/
-│   └── cs50-cybersecurity/   # Notes and reflection on the CS50 Cybersecurity course (Harvard)
+│   ├── cs50-cybersecurity/   # Notes and reflection on the CS50 Cybersecurity course (Harvard)
+│   └── fundamentals-generative-ai/  # Notes on the generative AI and agents module (Microsoft Learn)
 ├── projects/
 │   ├── canarytokens/         # Project 1: digital traps
 │   └── portswigger/          # PortSwigger labs and notes on SQL injection, XSS and authentication
@@ -70,7 +71,7 @@ cybersecurity-portfolio/
 
 Each folder has an `en/` subfolder with the English version of its documents (lab write-ups are only in Spanish).
 
-- [**notes/**](../notes/cs50-cybersecurity/en/README.md): course notes, with a summarized transcript and my own reflection.
+- [**notes/**](../notes/): course notes: [CS50 Cybersecurity](../notes/cs50-cybersecurity/en/README.md) (with a summarized transcript and my own reflection) and [Fundamentals of generative AI](../notes/fundamentals-generative-ai/en/README.md).
 - [**projects/**](../projects/): hands-on projects with their write-ups, and the [PortSwigger labs](../projects/portswigger/en/README.md) with their progress.
 - [**roadmap/**](../roadmap/en/README.md): indicative roadmap with goals, projects, certifications and resources.
 - [**tools/**](../tools/en/tools.md): script to install my cybersecurity tool environment, and its documentation.
