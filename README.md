@@ -2,31 +2,43 @@
 
 > 🇬🇧 [English version](en/README.md)
 
-> **English summary:** Cybersecurity portfolio of Nieves Núñez, Computer Engineering graduate (UCM). It collects hands-on projects, write-ups and study notes, currently focused on pentesting (Hack The Box, PortSwigger) and blue team work (a home SOC with Wazuh), with the eJPT certification as the next goal. Content is written in Spanish.
-
-Portfolio de ciberseguridad de **Nieves Núñez**, graduada en Ingeniería Informática (UCM). Aquí reúno mis proyectos prácticos, write-ups y apuntes, y enlazo los repositorios donde está cada parte.
+Portfolio de ciberseguridad de **Nieves Núñez**, graduada en Ingeniería Informática (UCM). Es el punto de entrada a todo mi trabajo: aquí están mis **proyectos propios** y desde aquí enlazo los **repositorios** de write-ups, labs y apuntes de cursos.
 
 **Enfoque actual:** pentesting en máquinas reales (Hack The Box, PortSwigger) y blue team (SOC con Wazuh). Próximo objetivo: certificación **eJPT**.
 
+## Proyectos propios
+
+Proyectos que diseño y documento yo, con su write-up y capturas. Viven en este repositorio, en [`projects/`](projects/).
+
+- [x] **[Trampas digitales con Canarytokens](projects/canarytokens/README.md):** detectar intrusos con documentos, URLs y credenciales trampa
+- [ ] **SOC en casa con Wazuh:** servidor y agente en máquinas virtuales, alertas y ataques simulados contra mi propio laboratorio
+- [ ] **Informe de auditoría web modelo:** auditoría de OWASP Juice Shop con resumen ejecutivo, hallazgos, riesgo y solución
+
+Análisis propio publicado en su propio repositorio:
+
+- **[A Dark Room: análisis de seguridad client-side](https://github.com/nievesnu/a-dark-room-security-analysis):** ingeniería inversa de un juego web desde la consola, manipulación del estado y abuso de lógica
+
 ## Repositorios
+
+Cada repositorio tiene su README en español e inglés.
+
+### Write-ups y labs
 
 | Repositorio | Contenido |
 |---|---|
+| [portswigger-web-security-academy](https://github.com/nievesnu/portswigger-web-security-academy) | Labs de PortSwigger Web Security Academy: write-ups de SQL injection (3 labs resueltos) y apuntes de SQL injection, XSS y autenticación |
 | [tryhackme-writeups](https://github.com/nievesnu/tryhackme-writeups) | Write-ups de TryHackMe: Pre Security, Cyber Security 101 y retos OSINT/CTF (flags ocultas) |
 | [overthewire-bandit](https://github.com/nievesnu/overthewire-bandit) | Write-ups de OverTheWire Bandit: línea de comandos de Linux, SSH y manejo de ficheros |
-| [a-dark-room-security-analysis](https://github.com/nievesnu/a-dark-room-security-analysis) | Análisis de seguridad client-side del juego web *A Dark Room*: ingeniería inversa, manipulación del estado y abuso de lógica |
-| [cisco-netacad-cybersecurity](https://github.com/nievesnu/cisco-netacad-cybersecurity) | Cisco NetAcad: Introduction to Cybersecurity (certificado) y Endpoint Security |
+| hackthebox-writeups *(próximamente)* | Write-ups de máquinas Medium retiradas de Hack The Box |
+
+### Apuntes de cursos
+
+| Repositorio | Contenido |
+|---|---|
+| [cisco-netacad-cybersecurity](https://github.com/nievesnu/cisco-netacad-cybersecurity) | Cisco NetAcad: Introduction to Cybersecurity (certificado), Ethical Hacker y Endpoint Security |
+| [harvard-cs50-cybersecurity](https://github.com/nievesnu/harvard-cs50-cybersecurity) | CS50 Cybersecurity (Harvard): transcripción resumida y reflexión propia |
 | [microsoft-sc900-notes](https://github.com/nievesnu/microsoft-sc900-notes) | Apuntes de Microsoft SC-900: seguridad, cumplimiento e identidad, Zero Trust y GRC |
-
-## Proyectos
-
-Proyectos prácticos en curso (diciembre 2026). Cada uno tendrá su write-up con capturas cuando esté terminado.
-
-- [x] **[Trampas digitales con Canarytokens](projects/canarytokens/README.md):** detectar intrusos con documentos, URLs y credenciales trampa
-- [ ] **[Labs de PortSwigger Web Security Academy](projects/portswigger/README.md):** write-ups de SQL injection (3 labs resueltos: datos ocultos, bypass del login y versión de la base de datos en Oracle) y apuntes de SQL injection, XSS y autenticación
-- [ ] **Informe de auditoría web modelo:** auditoría de OWASP Juice Shop con resumen ejecutivo, hallazgos, riesgo y solución
-- [ ] **SOC en casa con Wazuh:** servidor y agente en máquinas virtuales, alertas y ataques simulados contra mi propio laboratorio
-- [ ] **Write-ups de Hack The Box:** máquinas Medium retiradas
+| [generative-ai-notes](https://github.com/nievesnu/generative-ai-notes) | Apuntes de IA generativa y agentes (Microsoft Learn: Fundamentals of generative AI) |
 
 ## Formación y certificaciones
 
@@ -35,9 +47,9 @@ Proyectos prácticos en curso (diciembre 2026). Cada uno tendrá su write-up con
 | Curso | Entidad | Estado |
 |---|---|---|
 | [Introduction to Cybersecurity](https://github.com/nievesnu/cisco-netacad-cybersecurity) | Cisco NetAcad | ✅ Certificado |
-| [Hacker ético (Ethical Hacker)](notes/ethical-hacker/README.md) | Cisco NetAcad | 🔄 En curso (Módulo 1) |
+| [Hacker ético (Ethical Hacker)](https://github.com/nievesnu/cisco-netacad-cybersecurity/tree/main/ethical-hacker) | Cisco NetAcad | 🔄 En curso (Módulo 1) |
 | [SC-900: Security, Compliance and Identity Fundamentals](https://github.com/nievesnu/microsoft-sc900-notes) | Microsoft Learn | 📝 Formación y apuntes |
-| [CS50 Cybersecurity](notes/cs50-cybersecurity/README.md) | Harvard | ✅ Completado |
+| [CS50 Cybersecurity](https://github.com/nievesnu/harvard-cs50-cybersecurity) | Harvard | ✅ Completado |
 | [Pre Security](https://github.com/nievesnu/tryhackme-writeups) | TryHackMe | ✅ Completado |
 
 ### IA y datos
@@ -50,7 +62,7 @@ Proyectos prácticos en curso (diciembre 2026). Cada uno tendrá su write-up con
 | [AI Fluency: Framework and foundations](https://academy.claude.com/badges/de297b4b-62b8-448c-b9e6-9d5f7ffe7e37) | Anthropic Academy | ✅ Insignia (14 dic 2026) |
 | [Claude Code in Action](https://academy.claude.com/badges/7f613fd2-5142-4344-b071-ce744df3f570) | Anthropic Academy | ✅ Insignia (14 dic 2026) |
 | [Getting Started with Data](https://www.credly.com/org/ibm-skillsbuild/badge/getting-started-with-data) | IBM SkillsBuild | ⏳ Pendiente |
-| [Fundamentals of generative AI](notes/fundamentals-generative-ai/README.md) | Microsoft Learn | ✅ [Logro](https://learn.microsoft.com/api/achievements/share/es-es/NievesNez-5711/FP75YBCX?sharingId=A45009EBB7C60B27) (14 dic 2026) |
+| [Fundamentals of generative AI](https://github.com/nievesnu/generative-ai-notes) | Microsoft Learn | ✅ [Logro](https://learn.microsoft.com/api/achievements/share/es-es/NievesNez-5711/FP75YBCX?sharingId=A45009EBB7C60B27) (14 dic 2026) |
 
 Insignias de Anthropic Academy (cada una enlaza a su página de verificación en la tabla):
 
@@ -64,26 +76,20 @@ cybersecurity-portfolio/
 ├── LICENSE
 ├── en/                  # Versión en inglés de este README
 ├── img/                 # Imágenes del README (insignias)
-├── notes/
-│   ├── cs50-cybersecurity/  # Apuntes y reflexión del curso CS50 Cybersecurity (Harvard)
-│   ├── ethical-hacker/      # Apuntes del curso Ethical Hacker (Cisco NetAcad)
-│   └── fundamentals-generative-ai/  # Apuntes del módulo de IA generativa y agentes (Microsoft Learn)
-├── projects/
-│   ├── canarytokens/     # Proyecto 1: trampas digitales
-│   └── portswigger/      # Labs de PortSwigger y apuntes de SQL injection, XSS y autenticación
+├── projects/            # Proyectos propios
+│   └── canarytokens/    # Proyecto 1: trampas digitales
 ├── roadmap/
 │   └── README.md        # Plan de aprendizaje (diciembre 2026 → enero 2027)
 └── tools/
-    ├── ciberseguridad.sh # Script de instalación de herramientas
-    └── tools.md          # Herramientas por categoría
+    ├── ciberseguridad.sh  # Script de instalación de herramientas
+    └── tools.md           # Herramientas por categoría
 ```
 
-Cada carpeta tiene una subcarpeta `en/` con la versión en inglés de sus documentos (los write-ups de los labs están solo en español).
+Cada carpeta tiene una subcarpeta `en/` con la versión en inglés de sus documentos.
 
-- [**notes/**](notes/): apuntes de cursos: [CS50 Cybersecurity](notes/cs50-cybersecurity/README.md) (con transcripción resumida y reflexión propia), [Ethical Hacker](notes/ethical-hacker/README.md) (Cisco NetAcad) y [Fundamentals of generative AI](notes/fundamentals-generative-ai/README.md).
-- [**projects/**](projects/): proyectos prácticos con su write-up, y los [labs de PortSwigger](projects/portswigger/README.md) con su progreso.
+- [**projects/**](projects/): mis proyectos propios, cada uno con su write-up y capturas.
 - [**roadmap/**](roadmap/README.md): hoja de ruta orientativa con objetivos, proyectos, certificaciones y recursos.
-- [**tools/**](tools/): script para instalar mi entorno de herramientas de ciberseguridad y su documentación.
+- [**tools/**](tools/tools.md): script para instalar mi entorno de herramientas de ciberseguridad y su documentación.
 
 ## Ética
 
