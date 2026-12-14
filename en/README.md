@@ -33,6 +33,7 @@ Hands-on projects in progress (December 2026). Each one will get its write-up wi
 | Course | Provider | Status |
 |---|---|---|
 | [Introduction to Cybersecurity](https://github.com/nievesnu/cisco-netacad-cybersecurity) | Cisco NetAcad | ✅ Certificate |
+| [Ethical Hacker](../notes/ethical-hacker/en/README.md) | Cisco NetAcad | 🔄 In progress (Module 1) |
 | [SC-900: Security, Compliance and Identity Fundamentals](https://github.com/nievesnu/microsoft-sc900-notes) | Microsoft Learn | 📝 Training and notes |
 | [CS50 Cybersecurity](../notes/cs50-cybersecurity/en/README.md) | Harvard | ✅ Completed |
 | [Pre Security](https://github.com/nievesnu/tryhackme-writeups) | TryHackMe | ✅ Completed |
@@ -63,6 +64,7 @@ cybersecurity-portfolio/
 ├── img/                      # README images (badges)
 ├── notes/
 │   ├── cs50-cybersecurity/   # Notes and reflection on the CS50 Cybersecurity course (Harvard)
+│   ├── ethical-hacker/       # Notes on the Ethical Hacker course (Cisco NetAcad)
 │   └── fundamentals-generative-ai/  # Notes on the generative AI and agents module (Microsoft Learn)
 ├── projects/
 │   ├── canarytokens/         # Project 1: digital traps
@@ -76,7 +78,7 @@ cybersecurity-portfolio/
 
 Each folder has an `en/` subfolder with the English version of its documents (lab write-ups are only in Spanish).
 
-- [**notes/**](../notes/): course notes: [CS50 Cybersecurity](../notes/cs50-cybersecurity/en/README.md) (with a summarized transcript and my own reflection) and [Fundamentals of generative AI](../notes/fundamentals-generative-ai/en/README.md).
+- [**notes/**](../notes/): course notes: [CS50 Cybersecurity](../notes/cs50-cybersecurity/en/README.md) (with a summarized transcript and my own reflection), [Ethical Hacker](../notes/ethical-hacker/en/README.md) (Cisco NetAcad) and [Fundamentals of generative AI](../notes/fundamentals-generative-ai/en/README.md).
 - [**projects/**](../projects/): hands-on projects with their write-ups, and the [PortSwigger labs](../projects/portswigger/en/README.md) with their progress.
 - [**roadmap/**](../roadmap/en/README.md): indicative roadmap with goals, projects, certifications and resources.
 - [**tools/**](../tools/en/tools.md): script to install my cybersecurity tool environment, and its documentation.
