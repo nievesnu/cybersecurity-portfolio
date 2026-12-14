@@ -49,7 +49,7 @@ Proyectos prácticos en curso (diciembre 2026). Cada uno tendrá su write-up con
 | [AI Fluency: Framework and foundations](https://academy.claude.com/es/courses/ai-fluency-framework-foundations) | Anthropic Academy | En curso (5/15) |
 | [Claude Code in Action](https://academy.claude.com/es/courses/claude-code-in-action) | Anthropic Academy | En curso |
 | [Getting Started with Data](https://www.credly.com/org/ibm-skillsbuild/badge/getting-started-with-data) | IBM SkillsBuild | ⏳ Pendiente |
-| [Fundamentals of generative AI](https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/) | Microsoft Learn | ⏳ Pendiente |
+| [Fundamentals of generative AI](notes/fundamentals-generative-ai/README.md) | Microsoft Learn | ✅ [Logro](https://learn.microsoft.com/api/achievements/share/es-es/NievesNez-5711/FP75YBCX?sharingId=A45009EBB7C60B27) (14 dic 2026) |
 
 ## En este repositorio
 
@@ -59,7 +59,8 @@ cybersecurity-portfolio/
 ├── LICENSE
 ├── en/                  # Versión en inglés de este README
 ├── notes/
-│   └── cs50-cybersecurity/  # Apuntes y reflexión del curso CS50 Cybersecurity (Harvard)
+│   ├── cs50-cybersecurity/  # Apuntes y reflexión del curso CS50 Cybersecurity (Harvard)
+│   └── fundamentals-generative-ai/  # Apuntes del módulo de IA generativa y agentes (Microsoft Learn)
 ├── projects/
 │   ├── canarytokens/     # Proyecto 1: trampas digitales
 │   └── portswigger/      # Labs de PortSwigger y apuntes de SQL injection, XSS y autenticación
@@ -72,7 +73,7 @@ cybersecurity-portfolio/
 
 Cada carpeta tiene una subcarpeta `en/` con la versión en inglés de sus documentos (los write-ups de los labs están solo en español).
 
-- [**notes/**](notes/cs50-cybersecurity/README.md): apuntes de cursos, con transcripción resumida y reflexión propia.
+- [**notes/**](notes/): apuntes de cursos: [CS50 Cybersecurity](notes/cs50-cybersecurity/README.md) (con transcripción resumida y reflexión propia) y [Fundamentals of generative AI](notes/fundamentals-generative-ai/README.md).
 - [**projects/**](projects/): proyectos prácticos con su write-up, y los [labs de PortSwigger](projects/portswigger/README.md) con su progreso.
 - [**roadmap/**](roadmap/README.md): hoja de ruta orientativa con objetivos, proyectos, certificaciones y recursos.
 - [**tools/**](tools/): script para instalar mi entorno de herramientas de ciberseguridad y su documentación.
